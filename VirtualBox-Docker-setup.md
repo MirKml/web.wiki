@@ -3,7 +3,7 @@
 ## Setup for VirtualBox, installation for Ubuntu server
 * Download and install Virtualbox.
 * Download latest LTS Ubuntu server ISO image - currenctly 16.04
-* Create new virtual machine in Virtualbox UI - 64bit linux 1GB RAm 20GB HDD is enough
+* Create new virtual machine in Virtualbox UI - 64bit linux 1GB RAM 20GB HDD is enough
 * Set LTS Ubuntu server ISO as source - Storage -> Controller IDE -> Attributes: Optical Drive: Choose file with the ISO image
 * Start the Virtual Machine
 * ISO is loaded and executed, then install Ubuntu server into virtual box, choose minimum what you need, definitelly install the SSH server
