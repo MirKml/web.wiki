@@ -26,7 +26,7 @@ $ reboot
 $ sudo ufw status
 ```
 
-* Sets new interface in the VirtualBOx Gui for our VM - Settings -> Network -> Adapter 2 -> Attache To: VirtualBox host-only ethernet adatper 
+* Sets new interface in the VirtualBox Gui for our VM - Settings -> Network -> Adapter 2 -> Attache To: VirtualBox host-only ethernet adatper 
 * Disable DHCP for this adapter in main VirtualBox configuration: File -> Preferences -> Network -> Host Only Network -> Edit the first entry -> DHCP server -> uncheck Enable Server
 * Check network range for the host only adapter: File -> Preferences -> Network -> Host Only Network -> Edit the first entry -> Adapter -> see IPv4 adress: e.g. 192.168.56.1, IPv4 network mask: 255.255.255.0
 * Boot guest vm, new network interface is created, check this one with `$ ip addr`, `$ ifconfig`, you will se some 
