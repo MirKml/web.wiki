@@ -4,9 +4,10 @@
 * Download and install Virtualbox.
 * Download latest LTS Ubuntu server ISO image - currenctly 16.04
 * Create new virtual machine in Virtualbox UI - 64bit linux 1GB RAM 20GB HDD is enough
+* It's necessary to run 64-bit quest OS under VirtualBox, it's necessary to be enabled Vt-x/AMD-V Virtualization support in Host OS. Check this support in the BIOS setup.
 * Set LTS Ubuntu server ISO as source - Storage -> Controller IDE -> Attributes: Optical Drive: Choose file with the ISO image
 * Start the Virtual Machine
-* ISO is loaded and executed, then install Ubuntu server into virtual box, choose minimum what you need, definitelly install the SSH server
+* ISO is loaded and executed, then install Ubuntu server into virtual box, choose minimum what you need, definitely install the SSH server
 * $ sudo dpkg-reconfigure keyboard-configuration for the correct default locale and keyboard
 * Switching keyboard in the console through ```$ sudo loadkeys cz; $ sudo loadkeys us;```
 
