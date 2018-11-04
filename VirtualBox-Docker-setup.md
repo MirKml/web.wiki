@@ -64,12 +64,13 @@ $ reboot
 * mount the cdrom in guest VM: $ sudo mount /dev/cdrom /media/cdrom
 * $ cd /media/cdrom
 * $ sudo bash ./VBoxLinuxAdditions.run
-* setup the shared folder in the GUI for VM: Settting -> Shared Folder - check auto mount
+* setup the shared folder in the GUI for VM: Setting -> Shared Folder - check auto mount
 * $ reboot VM
 * after reboot, shared folder is automatically mounted into /media/sf_<folderName>
 * see the permissions $ ls /media/sf_<folderName> => drwxrwx--- 1 root vboxsf
 * add current user into particular group for shared folder access: $ usermod -aG vboxsf $USER
 * $ logout/login
+* if still no directory content is presented, try to mount it manually - $ sudo mount -t vboxsf vboxShare /media/sf_vboxShare
 
 For updating Guest Additions, procedure is same as install - insert ISO from VirtualBox GUI, mount the CDROM in guest OS and run the bash script. When VirtualBox is upgraded, it's recommended to upgrade also Guest Additions.
 
