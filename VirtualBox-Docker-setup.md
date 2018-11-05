@@ -70,7 +70,7 @@ $ reboot
 * see the permissions $ ls /media/sf_<folderName> => drwxrwx--- 1 root vboxsf
 * add current user into particular group for shared folder access: $ usermod -aG vboxsf $USER
 * $ logout/login, you will see content of shared folder in /media/sf_<folderName>
-* for ubuntu 18.04+ there is weird problem in timing of start virtualbox addition service, mostly it's necessary to start virtual box service manually, because it's dead - sudo systemctl restart vboxadd-service.service, then content of shared folders will be visible
+* for ubuntu 18.04+ there is [weird problem with timing](https://superuser.com/questions/1295025/virtualbox-folder-does-not-automatically-mount-windows-7-host-ubuntu-17-10-gu/1349958#1349958) of start virtualbox addition service, mostly it's necessary to start virtual box service manually, because it's dead - sudo systemctl restart vboxadd-service.service, then content of shared folders will be visible
 * if still no directory content is presented, try to mount it manually - $ sudo mount -t vboxsf vboxShare /media/sf_vboxShare
 
 For updating Guest Additions, procedure is same as install - insert ISO from VirtualBox GUI, mount the CDROM in guest OS and run the bash script. When VirtualBox is upgraded, it's recommended to upgrade also Guest Additions.
